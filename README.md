@@ -1,0 +1,2 @@
+# miniproject
+During learning javascript
